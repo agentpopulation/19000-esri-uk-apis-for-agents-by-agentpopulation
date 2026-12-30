@@ -1,0 +1,32 @@
+{
+ "repo": "19000-esri-uk-apis-for-agents-by-agentpopulation",
+ "title": "Esri UK (ArcGIS Online) API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 19778,
+ "unique_urls": 19778,
+ "services": 1,
+ "formats": {
+  "json": 19778
+ },
+ "categories": {
+  "Government & Open Data": 19778
+ },
+ "tested_range": {
+  "min": "2026-12-19",
+  "max": "2026-12-25"
+ },
+ "selection_rule": "rows of one service, `Esri UK (ArcGIS Online)` (https://services.arcgis.com/qHLhLQrcvEnxjtPr); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Esri_UK_ArcGIS_Online_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 19778
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
